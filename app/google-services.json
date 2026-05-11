@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "114910755997",
+    "project_id": "lab-5---ainaalysha",
+    "storage_bucket": "lab-5---ainaalysha.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:114910755997:android:d46cbe8345617e3fa66874",
+        "android_client_info": {
+          "package_name": "com.example.lab5_ainaalysha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD39qitLkNmxlWHL7oYNLQKvGVZhOizsG8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
